@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://pmshadin.dev" target="_blank">
-    <img src="./neofetch.svg?v=1796906285" alt="Neofetch Stats" />
+    <img src="./neofetch.svg?v=1796995209" alt="Neofetch Stats" />
     <br/>
-    <img src="./github_advanced_stats.svg?v=1796906287" alt="Advanced GitHub Stats" />
+    <img src="./github_advanced_stats.svg?v=1796995211" alt="Advanced GitHub Stats" />
   </a>
 </p>
